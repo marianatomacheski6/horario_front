@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Formulário</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">	
+	<link rel="stylesheet" href="../asset/style/professor.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Lexend:wght@100..900&family=Nerko+One&display=swap" rel="stylesheet">
+
+</head>
+<body>
+	<h1>Cadastro de Professor</h1>
+	<form id="cadastro_professor">
+		<label for="nome">Nome do Professor:</label>
+		<input type="text" id="nome"><br>
+		<br>
+		<label for="cpf">CPF:</label>
+		<input type="text" id="cpf"><br>
+		<br>
+		
+	<div class="btn-class">
+		<button type="button" id="submit-btn-salvar" onclick="salvar()">Salvar</button>
+		<button type="button" id="submit-btn-consultar" onclick="consultar()">Consultar</button>
+		<button type="button" id="submit-btn-alterar" onclick="alterar()">Alterar</button>
+		<button type="button" id="submit-btn-apagar" onclick="apagar()">Apagar</button>	
+	</div>
+		<!-- <button type="submit" onclick="executar()">Enviar</button> -->
+	</form>
+	
+	<button class="button-home" onclick="window.location.href='../page/home.html'">Voltar para a página inicial</button>
+	
+	<script src="../script/professor.js"></script>
+</body>
+</html>
